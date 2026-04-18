@@ -1,0 +1,11 @@
+welcomeChannelID:(Insert Welcome Channel ID)
+reminderChannelID:(Insert Reminder Channel ID)
+botChannelID:(Insert Bot Command Channel ID)
+footerText:Rotaract BOT
+adminRole:(Case-Sensitive Admin Role Name)
+defaultRole:(Case-Sensitve Default Role Name)
+version:PUBLIC
+coolDownTime:30
+eventAPICooldown:3600
+leaderBoardMax:10
+leaderBoardSheetID:(Insert Google Sheet URL File ID)
