@@ -1,5 +1,5 @@
 # <b>UAFS Rotaract BOT</b>
-UAFS Rotaract Bot is a Discord bot project made use for the UAFS Rotaract Discord server, giving members more interaction inside server, using discord.py to request data from Discord's API. It contains features such as an event announcer, leaderboard, welcome system, and etc. More details about the features have been listed below.
+UAFS Rotaract Bot is a Discord bot project made use for the UAFS Rotaract Discord server, giving members more interaction inside server, using discord.py to request data from Discord's API. It contains features such as an event announcer, leaderboard, welcome system, and etc. More details about the features have been listed below. This project was made possible by using <a href="https://discordpy.readthedocs.io/en/stable/#">discord.py</a>, which is a Discord API wrapper for Python.
 
 ## <b>Navigation</b>
 - [UAFS Rotaract BOT](#uafs-rotaract-bot)
