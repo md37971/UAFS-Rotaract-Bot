@@ -1,5 +1,5 @@
 # <b>UAFS Rotaract BOT</b>
-UAFS Rotaract Bot is a Discord bot project made use for the UAFS Rotaract Discord server, giving members more interaction inside server, using discord.py to request data from Discord's API. It contains features such as an event announcer, leaderboard, welcome system, and etc. More details about the features have been listed below. This project was made possible by using <a href="https://discordpy.readthedocs.io/en/stable/#">discord.py</a>, which is a Discord API wrapper for Python.
+UAFS Rotaract Bot is a Discord bot project made use for the UAFS Rotaract Discord server, giving members more interaction inside server, using discord.py to request data from Discord's API. It contains features such as an event announcer, leaderboard, welcome system, and etc. More details about the features have been listed below. This project was made possible by using <a href="https://discordpy.readthedocs.io/en/stable/#">discord.py</a>, which is an API wrapper for Python.
 
 ## <b>Navigation</b>
 - [UAFS Rotaract BOT](#uafs-rotaract-bot)
@@ -45,11 +45,11 @@ pip install -r requirements.txt
 ### <b>Part II - Create a Discord Bot </b>
 You'll obviously need a Discord bot for this project to run.
 
-- Once you have a Discord account, go to the Discord Application portal and create a new application.
-- When the bot is created, you'll want to go to the bot's settings and enable the following boxes.
+1) Once you have a Discord account, go to the Discord Application portal and create a new application.
+2) When the bot is created, you'll want to go to the bot's settings and enable the following boxes.
    - Enable ```SERVER MEMBERS INTENT``` and ```MESSAGE MEMBERS INTENT```
    - Check ```bot``` from OAuth2.
-- Go to the bot's permissions and enable the following permissions.
+3) Go to the bot's permissions and enable the following permissions.
   - Manage Roles
   - View Channels
   - Send Messages
@@ -58,7 +58,12 @@ You'll obviously need a Discord bot for this project to run.
   - Attach Files
   - Read Message History
   - Use External Emojis
-- Then invite the bot to your Discord server.
+4) Invite the bot to your Discord server.
+5) Then, you'll have to create a ```.env``` file in the same directory as the ```main.py``` file, and write the following into the ```.env``` file.
+   ```bash
+   BOT_TOKEN=(Insert Discord Bot Token here)
+   ```
+
 
 
 ### <b>Part III - Setup the Config Text Files</b>
@@ -88,6 +93,7 @@ leaderBoardSheetID:(Insert Google Sheet ID)
     - ```coolDownTime``` and ```eventAPICooldown``` - Timer <b>(in seconds)</b> of an event API and message cooldown after a command was sent.
     - ```leaderBoardMax``` - Number of people to be displayed when the leaderboard command is used.
     - ```leaderBoardSheetID``` - ID of google sheet, will be explained later in the instructions.
+    - ```bannedWordCount``` - How many words a spam account needs before it gets deleted and banned.
 4) Complete the values of the ```config.txt``` of what you wish.
 5) There is also the ```scamWords.txt```, this is where any scam words can be listed in this text file. It should be in this format:
 ```
