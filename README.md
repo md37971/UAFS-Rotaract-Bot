@@ -59,9 +59,9 @@ You'll obviously need a Discord bot for this project to run.
   - Read Message History
   - Use External Emojis
 4) Invite the bot to your Discord server.
-5) Then, you'll have to create a ```.env``` file in the same directory as the ```main.py``` file, and write the following into the ```.env``` file.
+5) Then, you'll have to create a ```.env``` file in the same directory as the ```main.py``` file, and write the following into the ```.env``` file. A ```.env.example``` file has been provided as an example.
    ```bash
-   BOT_TOKEN=(Insert Discord Bot Token here)
+   BOT_TOKEN=DISCORD_BOT_TOKEN
    ```
 
 
